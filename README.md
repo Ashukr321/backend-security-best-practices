@@ -27,6 +27,7 @@ Each folder covers one topic: the attack, ❌ vulnerable code, ✅ secure code, 
 | 16 | [Business Logic](16-business-logic/README.md) | A04 Insecure Design |
 | 17 | [Infrastructure and Docker](17-infrastructure-and-docker/README.md) | A05 Security Misconfiguration |
 | 18 | [Security Testing and SDLC](18-security-testing/README.md) | All |
+| 19 | [Interview Questions (with counter questions)](19-interview-questions/README.md) | All |
 
 ## Packages at a glance (Node.js)
 
